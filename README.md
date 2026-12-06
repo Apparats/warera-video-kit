@@ -4,6 +4,12 @@ Short vertical videos (TikTok, Reels, Shorts) that tell **real stories from WarE
 
 Everything is built with **[Remotion](https://www.remotion.dev)**: each video is React code rendered to MP4. This kit is a template: for a new story you reuse the soldiers, tanks, maps, scenery, sounds, watermark and outro, and only write the scenes.
 
+![Frames from videos made with this kit](docs/showcase.jpg)
+*Frames from real videos made with this kit (narrated in Spanish): alliances, map conquests, island battles.*
+
+![The Example composition included in this repo](docs/example.jpg)
+*The `Example` composition included here: hook → map context → battle.*
+
 It is designed to be driven with **[Claude Code](https://claude.com/claude-code)**: you tell Claude the story, it adapts it into a script, animates it, checks frames and renders. `CLAUDE.md` and the `animator` skill hold all the rules we learned making the first videos.
 
 ---
