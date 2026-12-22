@@ -2,3 +2,9 @@ node_modules
 out
 .DS_Store
 .env
+
+# downloaded by `npm run globe:setup`: belongs to WarEra / open terrain data, not redistributed here
+public/globe/map.json
+public/globe/sprite.*
+public/globe/font/
+public/globe/dem/

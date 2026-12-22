@@ -14,3 +14,4 @@ Remotion project for short vertical (1080x1920, 30 fps) videos that tell real st
 - Coherence over fidelity: adapt the raw story into a cause → consequence chain; show the user a logline + beat sheet and get approval before animating.
 - Check your work by rendering stills (`npx remotion still …`) and looking at them, not by trusting the code. Run `npm run lint` before calling anything done.
 - Use `--port` other than 3000 for the studio/render if port 3000 is busy.
+- **"Mission briefing" style** (globe, thermal, night vision, battlefield): read `BRIEFING-STYLE.md` first. It is the exception to "don't repeat the dark map".

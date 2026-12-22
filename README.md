@@ -10,6 +10,11 @@ Everything is built with **[Remotion](https://www.remotion.dev)**: each video is
 ![The Example composition included in this repo](docs/example.jpg)
 *The `Example` composition included here: hook → map context → battle.*
 
+### New: "mission briefing" style
+
+![Mission briefing style](docs/briefing.jpg)
+*3D globe with the live game map, thermal camera, night vision and battlefield scenes, all fed by the public API. Guide: **[BRIEFING-STYLE.md](BRIEFING-STYLE.md)**. Run `npm run globe:setup` once, then open `BriefingExample`.*
+
 It is designed to be driven with **[Claude Code](https://claude.com/claude-code)**: you tell Claude the story, it adapts it into a script, animates it, checks frames and renders. `CLAUDE.md` and the `animator` skill hold all the rules we learned making the first videos.
 
 ---
@@ -134,7 +139,10 @@ src/
   Watermark.tsx            bottom-right badge
   Outro.tsx                fixed outro
   scenes/Example.tsx       example story: copy it to start yours
+  Globe.tsx, Battlefield.tsx, Briefing.tsx, scenes/Briefing*.tsx
+                           "mission briefing" style (see BRIEFING-STYLE.md)
 tools/
+  globe*.mjs               map, battle and terrain data for the briefing style
   sfx.py                   synthesises every sound effect (no third-party files)
 out/                       rendered MP4s (git-ignored)
 ```

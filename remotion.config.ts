@@ -11,3 +11,6 @@ Config.setRspack(true);
 Config.setVideoImageFormat("jpeg");
 Config.setOverwriteOutput(true);
 Config.setDefaultPremountInSeconds(2);
+
+// GPU WebGL: needed by the globe and the 3D battlefield
+Config.setChromiumOpenGlRenderer("angle");
